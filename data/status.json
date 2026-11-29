@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:00:33Z",
+  "generated_at": "2026-11-29T00:00:35Z",
   "netflow_gate": {
     "mode": "event_driven",
     "waits_for_baseline": false
@@ -257,49 +257,6 @@
     ]
   },
   "runs": [
-    {
-      "ts": "2026-11-15T14:00:01Z",
-      "run_id": "20261115T1400Z-btc",
-      "result": "NoSignal",
-      "reason": "price_or_atr_unavailable",
-      "detail": "composer needs last price + ATR for level math",
-      "net_flow_btc": 4346.31393012,
-      "coverage": 1.0,
-      "baseline_mean": 1906.682840822,
-      "observation": {
-        "a": {
-          "fired": true,
-          "fired_signals": [
-            "fng_extreme_fear"
-          ],
-          "direction_bias": "bearish_crowd",
-          "funding_zscore": null,
-          "fng_value": 10,
-          "fng_classification": "Extreme Fear",
-          "taker_buy_dominance": null,
-          "taker_sell_dominance": null
-        },
-        "b": {
-          "extreme": true,
-          "direction": "inflow",
-          "unclear_reason": null,
-          "net_flow_btc": 4346.31,
-          "net_flow_pct_reserves": 0.005393,
-          "total_reserves_btc": 805965.92,
-          "extreme_basis": "absolute",
-          "coverage": 1.0,
-          "single_tx_dominated": false
-        },
-        "near_miss": "both_lit"
-      },
-      "alert_id": "ALERT-20261115-btc",
-      "alert": {
-        "direction": "inflow",
-        "net_flow_btc": 4346.31,
-        "pct_reserves": 0.005393,
-        "basis": "absolute"
-      }
-    },
     {
       "ts": "2026-11-15T16:00:01Z",
       "run_id": "20261115T1600Z-btc",
@@ -3691,6 +3648,43 @@
         "near_miss": "both_lit"
       },
       "signal_id": "CAS-20261128-btc"
+    },
+    {
+      "ts": "2026-11-29T00:00:01Z",
+      "run_id": "20261129T0000Z-btc",
+      "result": "FIRED",
+      "reason": null,
+      "detail": null,
+      "net_flow_btc": 1768.03602842,
+      "coverage": 1.0,
+      "baseline_mean": 3123.0462912756666,
+      "observation": {
+        "a": {
+          "fired": true,
+          "fired_signals": [
+            "fng_extreme_fear"
+          ],
+          "direction_bias": "bearish_crowd",
+          "funding_zscore": 0.0941,
+          "fng_value": 11,
+          "fng_classification": "Extreme Fear",
+          "taker_buy_dominance": false,
+          "taker_sell_dominance": false
+        },
+        "b": {
+          "extreme": true,
+          "direction": "inflow",
+          "unclear_reason": null,
+          "net_flow_btc": 1768.04,
+          "net_flow_pct_reserves": 0.002214,
+          "total_reserves_btc": 798467.7,
+          "extreme_basis": "absolute",
+          "coverage": 1.0,
+          "single_tx_dominated": false
+        },
+        "near_miss": "both_lit"
+      },
+      "signal_id": "CAS-20261129-btc"
     }
   ],
   "signals": [],
@@ -3787,7 +3781,8 @@
     "CAS-20261125-btc",
     "CAS-20261126-btc",
     "CAS-20261127-btc",
-    "CAS-20261128-btc"
+    "CAS-20261128-btc",
+    "CAS-20261129-btc"
   ],
   "pending_alerts": [
     "ALERT-20260720-btc",
@@ -3819,13 +3814,13 @@
   "ledger": [],
   "alert_ledger": [],
   "reserves": {
-    "generated_at": "2026-11-28T22:00:33Z",
+    "generated_at": "2026-11-29T00:00:35Z",
     "total_btc": 786447.44,
     "wallet_count": 24,
     "refreshed_count": 24,
     "exchange_count": 4,
-    "btc_price": 59336.54,
-    "total_usd": 46665069902.0,
+    "btc_price": 59367.24,
+    "total_usd": 46689213838.0,
     "per_exchange": [
       {
         "exchange": "Binance",
@@ -4077,11 +4072,11 @@
   },
   "daily": {
     "take": {
-      "headline": "恐惧冻结在10，链上却有人在悄悄移仓",
-      "body": "恐惧贪婪指数10，「极度恐慌」——而且这几天基本没动，人群情绪像被钉在地板上。资金费率+0.30σ，taker均衡，期货端没有踩踏，这和「人人割肉逃命」的叙事对不上。真正让我警觉的是：交易所储备净流入1768枚BTC，覆盖度1.0，链上同时出现异动——这不是随机噪音，是「有人在做决定」的痕迹。我在盯的是：净流量方向是否持续扩大，以及情绪能不能从这个冻结状态里解冻——如果恐慌继续钉死而链上流量反转流出，我的判断会整个翻面。【非投资建议】"
+      "headline": "恐慌钉在11，链上却悄悄搬了1768枚进来",
+      "body": "恐惧贪婪指数从12挪到11，基本没动——人群的恐慌不是在消退，是在结冰，僵在极端区出不来。但交易所储备净流入1768枚BTC，链上和情绪在讲两个故事，这个裂缝值得盯紧。资金费率+0.09σ、吃单方向均衡，期货市场没在尖叫也没在崩溃，只是按住不动，配合现价59367附近的沉默，整个盘面像一个还没决定去哪儿的人站在路口。我在等的翻盘信号：要么恐慌指数开始真正松动向上，要么净流入反转变流出——两者都没出现之前，「信号区」这三个字我只当警报灯亮起，不当发令枪响。"
     },
     "voice_status": "ok",
     "near_miss": "both_lit",
-    "generated_at": "2026-11-28T22:00:33Z"
+    "generated_at": "2026-11-29T00:00:35Z"
   }
 }
