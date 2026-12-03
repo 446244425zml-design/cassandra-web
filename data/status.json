@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:00:40Z",
+  "generated_at": "2026-12-03T12:00:56Z",
   "netflow_gate": {
     "mode": "event_driven",
     "waits_for_baseline": false
@@ -257,49 +257,6 @@
     ]
   },
   "runs": [
-    {
-      "ts": "2026-11-22T00:00:01Z",
-      "run_id": "20261122T0000Z-btc",
-      "result": "NoSignal",
-      "reason": "price_or_atr_unavailable",
-      "detail": "composer needs last price + ATR for level math",
-      "net_flow_btc": 13564.81260548,
-      "coverage": 1.0,
-      "baseline_mean": 2390.9787847234998,
-      "observation": {
-        "a": {
-          "fired": true,
-          "fired_signals": [
-            "fng_extreme_fear"
-          ],
-          "direction_bias": "bearish_crowd",
-          "funding_zscore": null,
-          "fng_value": 11,
-          "fng_classification": "Extreme Fear",
-          "taker_buy_dominance": null,
-          "taker_sell_dominance": null
-        },
-        "b": {
-          "extreme": true,
-          "direction": "inflow",
-          "unclear_reason": null,
-          "net_flow_btc": 13564.81,
-          "net_flow_pct_reserves": 0.017033,
-          "total_reserves_btc": 796365.18,
-          "extreme_basis": "both",
-          "coverage": 1.0,
-          "single_tx_dominated": false
-        },
-        "near_miss": "both_lit"
-      },
-      "alert_id": "ALERT-20261122-btc",
-      "alert": {
-        "direction": "inflow",
-        "net_flow_btc": 13564.81,
-        "pct_reserves": 0.017033,
-        "basis": "both"
-      }
-    },
     {
       "ts": "2026-11-22T02:00:01Z",
       "run_id": "20261122T0200Z-btc",
@@ -3652,6 +3609,44 @@
         "near_miss": "both_lit"
       },
       "signal_id": "CAS-20261203-btc"
+    },
+    {
+      "ts": "2026-12-03T12:00:01Z",
+      "run_id": "20261203T1200Z-btc",
+      "result": "FIRED",
+      "reason": null,
+      "detail": null,
+      "net_flow_btc": 7769.25225924,
+      "coverage": 1.0,
+      "baseline_mean": 3422.601348180833,
+      "observation": {
+        "a": {
+          "fired": true,
+          "fired_signals": [
+            "funding_extreme",
+            "fng_extreme_fear"
+          ],
+          "direction_bias": "bearish_crowd",
+          "funding_zscore": -3.5113,
+          "fng_value": 13,
+          "fng_classification": "Extreme Fear",
+          "taker_buy_dominance": false,
+          "taker_sell_dominance": false
+        },
+        "b": {
+          "extreme": true,
+          "direction": "inflow",
+          "unclear_reason": null,
+          "net_flow_btc": 7769.25,
+          "net_flow_pct_reserves": 0.009789,
+          "total_reserves_btc": 793649.08,
+          "extreme_basis": "both",
+          "coverage": 1.0,
+          "single_tx_dominated": true
+        },
+        "near_miss": "both_lit"
+      },
+      "signal_id": "CAS-20261203-btc"
     }
   ],
   "signals": [],
@@ -3785,37 +3780,37 @@
   "ledger": [],
   "alert_ledger": [],
   "reserves": {
-    "generated_at": "2026-12-03T10:00:40Z",
-    "total_btc": 799082.57,
+    "generated_at": "2026-12-03T12:00:56Z",
+    "total_btc": 780743.14,
     "wallet_count": 24,
     "refreshed_count": 24,
     "exchange_count": 4,
-    "btc_price": 52939.66,
-    "total_usd": 42303159506.0,
+    "btc_price": 52511.68,
+    "total_usd": 40998134184.0,
     "per_exchange": [
       {
         "exchange": "Binance",
         "count": 2,
-        "btc": 422966.8397,
-        "pct": 52.9
+        "btc": 404627.4157,
+        "pct": 51.8
       },
       {
         "exchange": "Bitfinex",
         "count": 2,
         "btc": 163164.7457,
-        "pct": 20.4
+        "pct": 20.9
       },
       {
         "exchange": "Robinhood",
         "count": 1,
         "btc": 140849.9856,
-        "pct": 17.6
+        "pct": 18.0
       },
       {
         "exchange": "OKX",
         "count": 19,
         "btc": 72100.9979,
-        "pct": 9.0
+        "pct": 9.2
       }
     ],
     "wallets": [
@@ -3829,15 +3824,6 @@
         "explorer_url": "https://blockstream.info/address/34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo"
       },
       {
-        "exchange": "Binance",
-        "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
-        "address_short": "3M219KR5…xRP6",
-        "label_type": "cold",
-        "balance_btc": 174369.2464,
-        "refreshed": true,
-        "explorer_url": "https://blockstream.info/address/3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6"
-      },
-      {
         "exchange": "Bitfinex",
         "address": "bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97",
         "address_short": "bc1qgdjq…vw97",
@@ -3845,6 +3831,15 @@
         "balance_btc": 157010.0834,
         "refreshed": true,
         "explorer_url": "https://blockstream.info/address/bc1qgdjqv0av3q56jvd82tkdjpy7gdp9ut8tlqmgrpmv24sq90ecnvqqjwvw97"
+      },
+      {
+        "exchange": "Binance",
+        "address": "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6",
+        "address_short": "3M219KR5…xRP6",
+        "label_type": "cold",
+        "balance_btc": 156029.8224,
+        "refreshed": true,
+        "explorer_url": "https://blockstream.info/address/3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6"
       },
       {
         "exchange": "Robinhood",
@@ -4037,17 +4032,17 @@
       }
     ],
     "coverage": 100.0,
-    "net_flow_btc": 5805.48,
+    "net_flow_btc": 7769.25,
     "window_hours": 48,
     "address_book_version": "2026-06-17"
   },
   "daily": {
     "take": {
-      "headline": "恐慌冻住了，链上却在悄悄搬货",
-      "body": "恐惧贪婪指数13，「极度恐慌」档，而且最近几乎纹丝未动——情绪不是在退潮，是被按在水底。资金费率-3.13σ，空头拥挤到了统计异常的边缘，这不是理性做空，这是踩踏。偏偏链上同步出现5805枚BTC净流入交易所，人群在恐慌，但有人在移动筹码，两个信号同时亮起，我不会假装知道谁对——我盯的是：如果接下来净流量持续加速涌入，那就是真抛压；如果流量反转缩减，这波空头拥挤就变成了燃料。"
+      "headline": "恐惧钉在地板上，链上资金却悄悄搬家",
+      "body": "恐惧贪婪指数13，连续几天基本没动——市场不是在恐慌，是在「麻木式恐慌」，情绪卡死在极端区出不来。资金费率-3.51σ，空头已经把仓位堆成山，做空成本在尖叫；偏偏就在这时候，交易所储备净流入7769枚BTC，链上有人在动，方向是搬进交易所——这两件事同时发生，我不敢假装读懂。我在盯的是：净流入是否持续放大，还是昙花一现的噪音；如果资金费率开始快速回收、同时净流量反转流出，我会认真重新评估当前「极端恐慌即将耗尽」的惯性叙事——但现在，什么都没确认，只有一堆互相矛盾的信号在桌上瞪着我。"
     },
     "voice_status": "ok",
     "near_miss": "both_lit",
-    "generated_at": "2026-12-03T10:00:40Z"
+    "generated_at": "2026-12-03T12:00:56Z"
   }
 }
