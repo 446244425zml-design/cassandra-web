@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:00:37Z",
+  "generated_at": "2026-12-03T06:00:37Z",
   "netflow_gate": {
     "mode": "event_driven",
     "waits_for_baseline": false
@@ -257,49 +257,6 @@
     ]
   },
   "runs": [
-    {
-      "ts": "2026-11-21T14:02:44Z",
-      "run_id": "20261121T1402Z-btc",
-      "result": "NoSignal",
-      "reason": "price_or_atr_unavailable",
-      "detail": "composer needs last price + ATR for level math",
-      "net_flow_btc": 14601.02660548,
-      "coverage": 1.0,
-      "baseline_mean": 2390.9787847234998,
-      "observation": {
-        "a": {
-          "fired": true,
-          "fired_signals": [
-            "fng_extreme_fear"
-          ],
-          "direction_bias": "bearish_crowd",
-          "funding_zscore": null,
-          "fng_value": 12,
-          "fng_classification": "Extreme Fear",
-          "taker_buy_dominance": null,
-          "taker_sell_dominance": null
-        },
-        "b": {
-          "extreme": true,
-          "direction": "inflow",
-          "unclear_reason": null,
-          "net_flow_btc": 14601.03,
-          "net_flow_pct_reserves": 0.018047,
-          "total_reserves_btc": 809055.02,
-          "extreme_basis": "both",
-          "coverage": 1.0,
-          "single_tx_dominated": false
-        },
-        "near_miss": "both_lit"
-      },
-      "alert_id": "ALERT-20261121-btc",
-      "alert": {
-        "direction": "inflow",
-        "net_flow_btc": 14601.03,
-        "pct_reserves": 0.018047,
-        "basis": "both"
-      }
-    },
     {
       "ts": "2026-11-21T16:00:00Z",
       "run_id": "20261121T1600Z-btc",
@@ -3669,6 +3626,43 @@
         "near_miss": "both_lit"
       },
       "signal_id": "CAS-20261203-btc"
+    },
+    {
+      "ts": "2026-12-03T06:00:01Z",
+      "run_id": "20261203T0600Z-btc",
+      "result": "FIRED",
+      "reason": null,
+      "detail": null,
+      "net_flow_btc": 7243.66325924,
+      "coverage": 1.0,
+      "baseline_mean": 3422.601348180833,
+      "observation": {
+        "a": {
+          "fired": true,
+          "fired_signals": [
+            "fng_extreme_fear"
+          ],
+          "direction_bias": "bearish_crowd",
+          "funding_zscore": -1.3714,
+          "fng_value": 13,
+          "fng_classification": "Extreme Fear",
+          "taker_buy_dominance": false,
+          "taker_sell_dominance": false
+        },
+        "b": {
+          "extreme": true,
+          "direction": "inflow",
+          "unclear_reason": null,
+          "net_flow_btc": 7243.66,
+          "net_flow_pct_reserves": 0.008946,
+          "total_reserves_btc": 809741.32,
+          "extreme_basis": "both",
+          "coverage": 1.0,
+          "single_tx_dominated": false
+        },
+        "near_miss": "both_lit"
+      },
+      "signal_id": "CAS-20261203-btc"
     }
   ],
   "signals": [],
@@ -3802,13 +3796,13 @@
   "ledger": [],
   "alert_ledger": [],
   "reserves": {
-    "generated_at": "2026-12-03T04:00:37Z",
+    "generated_at": "2026-12-03T06:00:37Z",
     "total_btc": 796835.38,
     "wallet_count": 24,
     "refreshed_count": 24,
     "exchange_count": 4,
-    "btc_price": 59392.7,
-    "total_usd": 47326204783.0,
+    "btc_price": 56861.11,
+    "total_usd": 45308944299.0,
     "per_exchange": [
       {
         "exchange": "Binance",
@@ -4060,11 +4054,11 @@
   },
   "daily": {
     "take": {
-      "headline": "极恐冻住，链上7200 BTC悄悄入场，谁在装死？",
-      "body": "恐惧贪婪指数挂在13——极度恐慌——但它最近基本没动，情绪像一潭死水，既没有崩溃加速，也没有任何回暖迹象。与此同时，交易所储备净流入超过7200 BTC，链上有人在这片恐慌里悄悄移仓，人群叫苦的同时筹码在换手，这个组合让我不得不多看一眼。资金费率仅+0.21σ，合约端几乎没有多头押注，这不是「底部狂欢」的姿态，更像是大家都缩着不动。我在盯的是：净流入是否持续、恐惧指数会不会开始松动——如果情绪继续冻住但链上流入再放量，我会重新评估这片死寂的含义；如果流入逆转转为流出，那这次异动就只是噪音。【非投资建议】"
+      "headline": "恐慌凝固，链上已有人在接刀",
+      "body": "恐惧贪婪指数13，「极度恐慌」区间里一动不动，情绪不是在退潮——它在结冰。资金费率-1.37σ，空头付费保持压力，但Taker方向均衡，这不是踩踏，是僵持。真正让我皱眉的是储备净流入7243枚BTC：人群在尖叫，但有人在悄悄把筹码搬进交易所，或者搬出——方向决定一切，而我现在只能说「有人在动」。如果净流入持续放大且价格不破，我会重新考虑这是不是吸筹掩护；如果恐慌指数继续趴着而现价跟着往下滑，那这个「信号区」就只是一个陷阱的入口。"
     },
     "voice_status": "ok",
     "near_miss": "both_lit",
-    "generated_at": "2026-12-03T04:00:37Z"
+    "generated_at": "2026-12-03T06:00:37Z"
   }
 }
