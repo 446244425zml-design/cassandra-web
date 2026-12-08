@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:06:45Z",
+  "generated_at": "2026-12-08T20:06:14Z",
   "netflow_gate": {
     "mode": "event_driven",
     "waits_for_baseline": false
@@ -257,43 +257,6 @@
     ]
   },
   "runs": [
-    {
-      "ts": "2026-12-01T08:00:01Z",
-      "run_id": "20261201T0800Z-btc",
-      "result": "FIRED",
-      "reason": null,
-      "detail": null,
-      "net_flow_btc": 3685.36825924,
-      "coverage": 1.0,
-      "baseline_mean": 3207.5327006905,
-      "observation": {
-        "a": {
-          "fired": true,
-          "fired_signals": [
-            "fng_extreme_fear"
-          ],
-          "direction_bias": "bearish_crowd",
-          "funding_zscore": 1.0865,
-          "fng_value": 12,
-          "fng_classification": "Extreme Fear",
-          "taker_buy_dominance": false,
-          "taker_sell_dominance": false
-        },
-        "b": {
-          "extreme": true,
-          "direction": "inflow",
-          "unclear_reason": null,
-          "net_flow_btc": 3685.37,
-          "net_flow_pct_reserves": 0.004575,
-          "total_reserves_btc": 805582.82,
-          "extreme_basis": "absolute",
-          "coverage": 1.0,
-          "single_tx_dominated": true
-        },
-        "near_miss": "both_lit"
-      },
-      "signal_id": "CAS-20261201-btc"
-    },
     {
       "ts": "2026-12-01T10:00:01Z",
       "run_id": "20261201T1000Z-btc",
@@ -3608,6 +3571,49 @@
         "pct_reserves": 0.43096,
         "basis": "both"
       }
+    },
+    {
+      "ts": "2026-12-08T20:00:01Z",
+      "run_id": "20261208T2000Z-btc",
+      "result": "NoSignal",
+      "reason": "price_or_atr_unavailable",
+      "detail": "composer needs last price + ATR for level math",
+      "net_flow_btc": -248597.55260286,
+      "coverage": 1.0,
+      "baseline_mean": -2632.5008917765,
+      "observation": {
+        "a": {
+          "fired": true,
+          "fired_signals": [
+            "fng_extreme_fear"
+          ],
+          "direction_bias": "bearish_crowd",
+          "funding_zscore": null,
+          "fng_value": 7,
+          "fng_classification": "Extreme Fear",
+          "taker_buy_dominance": null,
+          "taker_sell_dominance": null
+        },
+        "b": {
+          "extreme": true,
+          "direction": "outflow",
+          "unclear_reason": null,
+          "net_flow_btc": -248597.55,
+          "net_flow_pct_reserves": 0.43096,
+          "total_reserves_btc": 576846.11,
+          "extreme_basis": "both",
+          "coverage": 1.0,
+          "single_tx_dominated": false
+        },
+        "near_miss": "both_lit"
+      },
+      "alert_id": "ALERT-20261208-btc",
+      "alert": {
+        "direction": "outflow",
+        "net_flow_btc": -248597.55,
+        "pct_reserves": 0.43096,
+        "basis": "both"
+      }
     }
   ],
   "signals": [],
@@ -3747,7 +3753,7 @@
   "ledger": [],
   "alert_ledger": [],
   "reserves": {
-    "generated_at": "2026-12-08T18:06:45Z",
+    "generated_at": "2026-12-08T20:06:14Z",
     "total_btc": 562874.73,
     "wallet_count": 24,
     "refreshed_count": 24,
@@ -4007,6 +4013,6 @@
     "take": null,
     "voice_status": "voice_failed",
     "near_miss": "both_lit",
-    "generated_at": "2026-12-08T18:06:45Z"
+    "generated_at": "2026-12-08T20:06:14Z"
   }
 }
