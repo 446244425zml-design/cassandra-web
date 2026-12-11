@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:00:41Z",
+  "generated_at": "2026-12-11T22:00:50Z",
   "netflow_gate": {
     "mode": "event_driven",
     "waits_for_baseline": false
@@ -257,43 +257,6 @@
     ]
   },
   "runs": [
-    {
-      "ts": "2026-12-04T10:00:01Z",
-      "run_id": "20261204T1000Z-btc",
-      "result": "FIRED",
-      "reason": null,
-      "detail": null,
-      "net_flow_btc": 23115.98325924,
-      "coverage": 1.0,
-      "baseline_mean": 3708.0294459385,
-      "observation": {
-        "a": {
-          "fired": true,
-          "fired_signals": [
-            "fng_extreme_fear"
-          ],
-          "direction_bias": "bearish_crowd",
-          "funding_zscore": -0.3866,
-          "fng_value": 6,
-          "fng_classification": "Extreme Fear",
-          "taker_buy_dominance": false,
-          "taker_sell_dominance": false
-        },
-        "b": {
-          "extreme": true,
-          "direction": "inflow",
-          "unclear_reason": null,
-          "net_flow_btc": 23115.98,
-          "net_flow_pct_reserves": 0.028486,
-          "total_reserves_btc": 811485.76,
-          "extreme_basis": "both",
-          "coverage": 1.0,
-          "single_tx_dominated": false
-        },
-        "near_miss": "both_lit"
-      },
-      "signal_id": "CAS-20261204-btc"
-    },
     {
       "ts": "2026-12-04T12:00:01Z",
       "run_id": "20261204T1200Z-btc",
@@ -3619,6 +3582,43 @@
         "near_miss": "both_lit"
       },
       "signal_id": "CAS-20261211-btc"
+    },
+    {
+      "ts": "2026-12-11T22:00:01Z",
+      "run_id": "20261211T2200Z-btc",
+      "result": "FIRED",
+      "reason": null,
+      "detail": null,
+      "net_flow_btc": -162931.64434901,
+      "coverage": 1.0,
+      "baseline_mean": -9471.134889686833,
+      "observation": {
+        "a": {
+          "fired": true,
+          "fired_signals": [
+            "fng_extreme_fear"
+          ],
+          "direction_bias": "bearish_crowd",
+          "funding_zscore": -0.4889,
+          "fng_value": 5,
+          "fng_classification": "Extreme Fear",
+          "taker_buy_dominance": false,
+          "taker_sell_dominance": false
+        },
+        "b": {
+          "extreme": true,
+          "direction": "outflow",
+          "unclear_reason": null,
+          "net_flow_btc": -162931.64,
+          "net_flow_pct_reserves": 0.411653,
+          "total_reserves_btc": 395798.11,
+          "extreme_basis": "both",
+          "coverage": 1.0,
+          "single_tx_dominated": false
+        },
+        "near_miss": "both_lit"
+      },
+      "signal_id": "CAS-20261211-btc"
     }
   ],
   "signals": [],
@@ -3761,31 +3761,31 @@
   "ledger": [],
   "alert_ledger": [],
   "reserves": {
-    "generated_at": "2026-12-11T20:00:41Z",
-    "total_btc": 379992.42,
+    "generated_at": "2026-12-11T22:00:50Z",
+    "total_btc": 380566.01,
     "wallet_count": 24,
     "refreshed_count": 24,
     "exchange_count": 4,
-    "btc_price": 46633.79,
-    "total_usd": 17720486659.0,
+    "btc_price": 46736.19,
+    "total_usd": 17786205431.0,
     "per_exchange": [
       {
         "exchange": "Bitfinex",
         "count": 2,
-        "btc": 167041.3957,
+        "btc": 167614.9886,
         "pct": 44.0
       },
       {
         "exchange": "Robinhood",
         "count": 1,
         "btc": 140849.9856,
-        "pct": 37.1
+        "pct": 37.0
       },
       {
         "exchange": "OKX",
         "count": 19,
         "btc": 72100.9979,
-        "pct": 19.0
+        "pct": 18.9
       },
       {
         "exchange": "Binance",
@@ -3818,7 +3818,7 @@
         "address": "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j",
         "address_short": "3JZq4atU…F97j",
         "label_type": "cold",
-        "balance_btc": 10031.3123,
+        "balance_btc": 10604.9053,
         "refreshed": true,
         "explorer_url": "https://blockstream.info/address/3JZq4atUahhuA9rLhXLMhhTo133J9rF97j"
       },
@@ -4019,11 +4019,11 @@
   },
   "daily": {
     "take": {
-      "headline": "恐惧指数钉死5，链上却在搬货——安静得可疑",
-      "body": "恐惧贪婪指数趴在5，「极度恐慌」标签贴了好几天没撕，读数基本没动——人群不是在恐慌，是在僵住。资金费率-0.31σ，轻度偏空但还没到尖叫区间，说明空头在场却没有歇斯底里地加仓。真正让我皱眉的是链上：储备净流出超过16万BTC，覆盖度1.0，这不是散户在挪零头——有人在把筹码从交易所搬走，情绪最烂的时候链上却在异动，这组合以前不总是好事，但也不总是坏事，我不打算替它下结论。我在盯的是：恐惧指数会不会从僵死开始松动，以及净流出是否持续放量——如果情绪回暖而链上流出骤停甚至反转，那才是让我重新评估当前叙事的信号。"
+      "headline": "恐惧指数钉死5，链上却在偷偷搬家",
+      "body": "恐惧贪婪指数趋于5，「极端恐惧」这几天基本没动，人群情绪像被钉在地板上——但这不是稳，这是麻木。资金费率-0.49σ，空头溢价尚在，不过Taker方向均衡，说明市场在恐慌里并没有疯狂砸单，只是按住不动。真正让我皱眉的是链上：储备净流量-162931.64 BTC，这个量级的币从交易所流出，和「人群极端且链上同时异动」的信号状态叠在一起，不像是散户在逃命，更像是有什么东西在悄悄挪仓。我在盯的是：恐惧指数能不能开始松动回升，以及储备净流向会不会在接下来几天反转——如果流出持续而情绪依然冰封，我会重新考虑这个信号的含义；如果流出骤停而指数还在5，那这个「信号区」可能就只是一个假警报。"
     },
     "voice_status": "ok",
     "near_miss": "both_lit",
-    "generated_at": "2026-12-11T20:00:41Z"
+    "generated_at": "2026-12-11T22:00:50Z"
   }
 }
