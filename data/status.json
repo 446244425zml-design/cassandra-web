@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:00:36Z",
+  "generated_at": "2026-12-30T00:00:37Z",
   "netflow_gate": {
     "mode": "event_driven",
     "waits_for_baseline": false
@@ -257,43 +257,6 @@
     ]
   },
   "runs": [
-    {
-      "ts": "2026-12-22T08:00:01Z",
-      "run_id": "20261222T0800Z-btc",
-      "result": "FIRED",
-      "reason": null,
-      "detail": null,
-      "net_flow_btc": -162931.64436414,
-      "coverage": 1.0,
-      "baseline_mean": -42055.05541118766,
-      "observation": {
-        "a": {
-          "fired": true,
-          "fired_signals": [
-            "fng_extreme_fear"
-          ],
-          "direction_bias": "bearish_crowd",
-          "funding_zscore": -0.0976,
-          "fng_value": 12,
-          "fng_classification": "Extreme Fear",
-          "taker_buy_dominance": false,
-          "taker_sell_dominance": false
-        },
-        "b": {
-          "extreme": true,
-          "direction": "outflow",
-          "unclear_reason": null,
-          "net_flow_btc": -162931.64,
-          "net_flow_pct_reserves": 0.410152,
-          "total_reserves_btc": 397246.7,
-          "extreme_basis": "both",
-          "coverage": 1.0,
-          "single_tx_dominated": false
-        },
-        "near_miss": "both_lit"
-      },
-      "signal_id": "CAS-20261222-btc"
-    },
     {
       "ts": "2026-12-22T10:00:01Z",
       "run_id": "20261222T1000Z-btc",
@@ -3618,6 +3581,44 @@
         "near_miss": "both_lit"
       },
       "signal_id": "CAS-20261229-btc"
+    },
+    {
+      "ts": "2026-12-30T00:00:01Z",
+      "run_id": "20261230T0000Z-btc",
+      "result": "FIRED",
+      "reason": null,
+      "detail": null,
+      "net_flow_btc": -162931.64436767,
+      "coverage": 1.0,
+      "baseline_mean": -63750.37568272683,
+      "observation": {
+        "a": {
+          "fired": true,
+          "fired_signals": [
+            "fng_extreme_fear",
+            "taker_buy_dominance"
+          ],
+          "direction_bias": null,
+          "funding_zscore": 0.5165,
+          "fng_value": 10,
+          "fng_classification": "Extreme Fear",
+          "taker_buy_dominance": true,
+          "taker_sell_dominance": false
+        },
+        "b": {
+          "extreme": true,
+          "direction": "outflow",
+          "unclear_reason": null,
+          "net_flow_btc": -162931.64,
+          "net_flow_pct_reserves": 0.413875,
+          "total_reserves_btc": 393673.73,
+          "extreme_basis": "both",
+          "coverage": 1.0,
+          "single_tx_dominated": false
+        },
+        "near_miss": "both_lit"
+      },
+      "signal_id": "CAS-20261230-btc"
     }
   ],
   "signals": [],
@@ -3745,7 +3746,8 @@
     "CAS-20261226-btc",
     "CAS-20261227-btc",
     "CAS-20261228-btc",
-    "CAS-20261229-btc"
+    "CAS-20261229-btc",
+    "CAS-20261230-btc"
   ],
   "pending_alerts": [
     "ALERT-20260720-btc",
@@ -3786,13 +3788,13 @@
   "ledger": [],
   "alert_ledger": [],
   "reserves": {
-    "generated_at": "2026-12-29T22:00:36Z",
+    "generated_at": "2026-12-30T00:00:37Z",
     "total_btc": 377224.49,
     "wallet_count": 24,
     "refreshed_count": 24,
     "exchange_count": 4,
-    "btc_price": 48136.38,
-    "total_usd": 18158221431.0,
+    "btc_price": 48078.6,
+    "total_usd": 18136425400.0,
     "per_exchange": [
       {
         "exchange": "Bitfinex",
@@ -4044,11 +4046,11 @@
   },
   "daily": {
     "take": {
-      "headline": "恐慌冻结在12，链上却在悄悄搬货",
-      "body": "恐惧贪婪指数钉死在12，极端恐慌区，而且这几天基本没有任何松动迹象——人群的情绪不是在退潮，是在原地僵着。但链上读数让我皱眉：交易所储备净流出超过16万枚BTC，覆盖度1.0，这不是散户在恐慌性抛售，更像是有人在趁乱搬仓。资金费率+1.46σ偏高、吃单方向均衡，说明衍生品市场还没跟上这个情绪极值——多空都没有真正压倒对方。我现在盯的是：恐惧贪婪指数会不会继续僵在原地、还是开始松动；如果链上流出持续放大而价格在48000附近按住不动，我会重新评估这波「搬货」的性质。让我翻盘的信号只有一个：情绪和链上行为开始背离收敛，而不是继续同向极端。"
+      "headline": "极恐冻住、链上却在搬货——信号区不是安全区",
+      "body": "恐惧贪婪指数贴着10爬，基本没动，人群已经进入「麻木式极恐」而不是新鲜的恐慌——这个区别很重要，麻木意味着情绪还没有释放完。资金费率+0.52σ、买盘主导，衍生品端偏多情绪和极恐指数同时存在，这个组合本身就是矛盾，市场在撒谎，只是还不知道对谁撒。真正让我盯紧的是储备净流量：-162931.64 BTC流出交易所，储备总量压在393673.73 BTC，链上在极恐中大幅搬货，这是「信号区」而非「安全区」的原因——搬出去可以是囤，也可以是场外备货等砸。如果资金费率开始翻负、或净流量方向逆转大量回流交易所，我会重新读这张牌；在那之前，我只是看着，不替任何人做决定。"
     },
     "voice_status": "ok",
     "near_miss": "both_lit",
-    "generated_at": "2026-12-29T22:00:36Z"
+    "generated_at": "2026-12-30T00:00:37Z"
   }
 }
